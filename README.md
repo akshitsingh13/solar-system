@@ -195,7 +195,7 @@ CSS class-based visibility (no JavaScript):
 | Vanilla CSS | UI panel, responsive layout |
 | Vanilla JS | DOM interactions, keyboard events |
 
----
+----
 
 ## 🔭 Possible Extensions
 
